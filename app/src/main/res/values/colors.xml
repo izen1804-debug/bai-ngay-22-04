@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Shopee-inspired Modern Palette -->
+    <color name="primary">#EE4D2D</color> <!-- Shopee Orange -->
+    <color name="primary_light">#FFF1F0</color>
+    <color name="secondary">#2673DD</color> <!-- Shopee Blue -->
+    <color name="background">#F5F5F5</color>
+    <color name="text_main">#222222</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E8E8E8</color>
+    <color name="price_color">#EE4D2D</color>
+    <color name="accent_gold">#FFC107</color>
+    
+    <!-- Maintain some space colors if needed for specific effects, but primary is Orange -->
+    <color name="space_bg">#F5F5F5</color> <!-- Redefined as light background -->
+    <color name="space_card">#FFFFFF</color> <!-- Redefined as white card -->
+    <color name="neon_cyan">#EE4D2D</color> <!-- Re-mapped to Orange -->
+    <color name="neon_purple">#2673DD</color> <!-- Re-mapped to Blue -->
+    <color name="neon_pink">#EE4D2D</color> <!-- Re-mapped to Orange -->
+</resources>

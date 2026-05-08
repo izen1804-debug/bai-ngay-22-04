@@ -82,12 +82,16 @@ public class PaymentActivity extends AppCompatActivity {
         btnConfirm.setOnClickListener(v -> {
             double finalTotal = subtotal - discount;
             
+            // Lưu lại đơn hàng vừa đặt trước khi xóa giỏ hàng
+            CartManager.getInstance().setLastOrderItems(CartManager.getInstance().getCartItems());
+            
             // Xóa giỏ hàng cục bộ và chuyển sang màn hình thành công
-            // Vì dữ liệu đã được đẩy lên Backend thông qua addToCartBackend lúc thêm sản phẩm
             CartManager.getInstance().clearCart();
             
             Intent intent = new Intent(PaymentActivity.this, PaymentSuccessActivity.class);
             intent.putExtra("TOTAL_PRICE", finalTotal);
+            intent.putExtra("DISCOUNT", discount);
+            intent.putExtra("SUBTOTAL", subtotal);
             startActivity(intent);
             finish();
         });

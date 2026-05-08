@@ -6,9 +6,11 @@ import java.util.List;
 public class CartManager {
     private static CartManager instance;
     private final List<CartItem> cartItems;
+    private List<CartItem> lastOrderItems;
 
     private CartManager() {
         cartItems = new ArrayList<>();
+        lastOrderItems = new ArrayList<>();
     }
 
     public static CartManager getInstance() {
@@ -16,6 +18,14 @@ public class CartManager {
             instance = new CartManager();
         }
         return instance;
+    }
+
+    public List<CartItem> getLastOrderItems() {
+        return lastOrderItems;
+    }
+
+    public void setLastOrderItems(List<CartItem> items) {
+        this.lastOrderItems = new ArrayList<>(items);
     }
 
     public void addProduct(Product product) {
